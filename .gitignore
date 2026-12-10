@@ -122,3 +122,8 @@ dist
 .pnp.*
 
 # End of https://mrkandreev.name/snippets/gitignore-generator/#Node
+
+/generated/prisma
+.agents/
+.claude/
+.windsurf/
